@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Silverskin
+Comment=Brushed silver title strips with a recessed black title channel and glossy round skin buttons.
+Type=Service
+X-KDE-ServiceTypes=AuroraeTheme
+X-KDE-Library=aurorae
+X-KDE-Aurorae-Corner-Radius=6
+X-KDE-PluginInfo-Name=Silverskin
+X-KDE-PluginInfo-Author=splicer scorn (voidrane)
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Website=https://github.com/numbpill3d/silverskin-aurorae
+X-KDE-PluginInfo-License=GPL-3.0-or-later
